@@ -46,7 +46,7 @@ The service is designed to receive raw readings from multiple scales coming from
 ## Running the application
 
 - Start Redis container with docker
-- run the command line: `mvnw spring-boot:run`
+- run the command line: `.\mvnw spring-boot:run`
 
 ---
 
